@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama Aplikasi (Primary Colors) -->
+    <color name="primary_blue">#4a6fff</color>           <!-- Biru utama dari desain -->
+    <color name="primary_blue_dark">#3366ff</color>      <!-- Biru lebih gelap -->
+    <color name="primary_blue_light">#e3ebff</color>     <!-- Biru sangat muda -->
+
+    <!-- Warna Secondary/Aksen -->
+    <color name="secondary_green">#4CAF50</color>        <!-- Hijau untuk online status -->
+    <color name="secondary_orange">#FF9800</color>       <!-- Orange untuk offline -->
+    <color name="secondary_yellow">#FFC107</color>       <!-- Kuning untuk rating -->
+    <color name="secondary_purple">#9C27B0</color>       <!-- Ungu untuk aksen lain -->
+
+    <!-- Warna Background -->
+    <color name="background_light">#f5f9ff</color>       <!-- Background utama (biru sangat muda) -->
+    <color name="background_white">#FFFFFF</color>       <!-- Putih untuk card -->
+    <color name="background_gray">#f8f9fa</color>        <!-- Abu-abu sangat muda -->
+
+    <!-- Warna Text -->
+    <color name="text_primary">#333333</color>           <!-- Teks utama (hitam soft) -->
+    <color name="text_secondary">#666666</color>         <!-- Teks sekunder -->
+    <color name="text_tertiary">#999999</color>          <!-- Teks tersier (placeholder) -->
+    <color name="text_white">#FFFFFF</color>             <!-- Teks putih -->
+    <color name="text_blue">#4a6fff</color>              <!-- Teks biru (link/button) -->
+    <color name="text_green">#4CAF50</color>             <!-- Teks hijau -->
+
+    <!-- Warna Border/Divider -->
+    <color name="border_light">#e0e0e0</color>           <!-- Border ringan -->
+    <color name="border_medium">#cccccc</color>          <!-- Border sedang -->
+    <color name="divider">#f0f0f0</color>                <!-- Divider untuk list -->
+
+    <!-- Warna Status/State -->
+    <color name="status_online">#4CAF50</color>          <!-- Status online (hijau) -->
+    <color name="status_offline">#FF9800</color>         <!-- Status offline (orange) -->
+    <color name="status_busy">#F44336</color>            <!-- Status sibuk (merah) -->
+    <color name="status_away">#FFC107</color>            <!-- Status away (kuning) -->
+
+    <!-- Warna Button/Interactive -->
+    <color name="button_primary">#4a6fff</color>         <!-- Tombol utama -->
+    <color name="button_primary_pressed">#3366ff</color> <!-- Tombol utama ditekan -->
+    <color name="button_secondary">#e3ebff</color>       <!-- Tombol sekunder -->
+    <color name="button_secondary_pressed">#d1dcff</color> <!-- Tombol sekunder ditekan -->
+    <color name="button_disabled">#cccccc</color>        <!-- Tombol disabled -->
+
+    <!-- Warna Card/Container -->
+    <color name="card_background">#FFFFFF</color>        <!-- Background card -->
+    <color name="card_shadow">#1a000000</color>         <!-- Shadow untuk card (10% opacity) -->
+    <color name="card_elevated">#f8f9fa</color>         <!-- Card elevated -->
+
+    <!-- Warna Chat Specific -->
+    <color name="chat_bubble_user">#4a6fff</color>       <!-- Bubble chat user -->
+    <color name="chat_bubble_doctor">#e3ebff</color>     <!-- Bubble chat dokter -->
+    <color name="chat_background">#fafafa</color>        <!-- Background area chat -->
+    <color name="chat_input_background">#FFFFFF</color>  <!-- Background input chat -->
+
+    <!-- Warna Artikel Specific -->
+    <color name="article_card">#FFFFFF</color>           <!-- Card artikel -->
+    <color name="article_title">#333333</color>          <!-- Judul artikel -->
+    <color name="article_desc">#666666</color>           <!-- Deskripsi artikel -->
+    <color name="article_meta">#999999</color>           <!-- Metadata (waktu baca) -->
+    <color name="article_category">#4a6fff</color>       <!-- Kategori artikel -->
+
+    <!-- Warna Rating/Review -->
+    <color name="rating_star_filled">#FFC107</color>     <!-- Bintang terisi -->
+    <color name="rating_star_empty">#E0E0E0</color>      <!-- Bintang kosong -->
+    <color name="rating_background">#FFF9C4</color>      <!-- Background rating -->
+
+    <!-- Warna Icon -->
+    <color name="icon_primary">#4a6fff</color>           <!-- Icon utama -->
+    <color name="icon_secondary">#666666</color>         <!-- Icon sekunder -->
+    <color name="icon_white">#FFFFFF</color>             <!-- Icon putih -->
+    <color name="icon_green">#4CAF50</color>             <!-- Icon hijau -->
+
+    <!-- Warna System -->
+    <color name="success">#4CAF50</color>                <!-- Success message -->
+    <color name="warning">#FF9800</color>                <!-- Warning message -->
+    <color name="error">#F44336</color>                  <!-- Error message -->
+    <color name="info">#2196F3</color>                   <!-- Info message -->
+
+    <!-- Warna Gradient (untuk banner) -->
+    <color name="gradient_start">#4a6fff</color>         <!-- Start gradient -->
+    <color name="gradient_end">#3366ff</color>           <!-- End gradient -->
+
+    <!-- Legacy Colors (untuk kompatibilitas) -->
+    <color name="purple_500">#4a6fff</color>             <!-- Legacy: ganti dengan biru -->
+    <color name="purple_700">#3366ff</color>             <!-- Legacy: ganti dengan biru gelap -->
+    <color name="purple_200">#e3ebff</color>             <!-- Legacy: ganti dengan biru muda -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_dark">#616161</color>
+    <color name="red">#F44336</color>
+    <color name="red_light">#FFCDD2</color>
+    <color name="red_dark">#D32F2F</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Pilih salah satu warna ini -->
+    <solid android:color="@color/purple_200" />
+    <!-- ATAU -->
+    <!-- <solid android:color="@color/primary_blue_light" /> -->
+    <!-- ATAU -->
+    <!-- <solid android:color="@color/button_secondary" /> -->
+
+    <corners android:radius="8dp" />
+    <padding
+        android:left="8dp"
+        android:top="4dp"
+        android:right="8dp"
+        android:bottom="4dp" />
+</shape>
